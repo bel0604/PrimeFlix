@@ -1,0 +1,50 @@
+.not-found {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #141414;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.not-found h1 {
+  font-size: 3rem;
+  color: #e50914;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(229, 9, 20, 0.7);
+}
+
+.not-found p {
+  font-size: 1.2rem;
+  color: #bbb;
+}
+.botao-erro {
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-radius: 30px; /* estilo pill */
+  text-transform: uppercase;
+  background: linear-gradient(45deg, #e50914, #b81d24);
+  color: #fff !important; /* força branco mesmo com Link */
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(229, 9, 20, 0.3);
+  transition: all 0.3s ease-in-out;
+  text-decoration: none; /* remove underline do Link */
+  display: inline-block;
+}
+
+.botao-erro:hover {
+  background: linear-gradient(45deg, #ff0a16, #d81f28);
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(229, 9, 20, 0.6);
+}
+
+.botao-erro:active {
+  transform: scale(0.95);
+}

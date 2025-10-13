@@ -1,0 +1,87 @@
+/* Container da página */
+.filme-page {
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #141414;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Título do filme */
+.filme-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #e50914;
+}
+
+/* Container do poster e infos */
+.filme-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Poster do filme */
+.filme-poster {
+  border-radius: 8px;
+  max-width: 300px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Informações do filme */
+.filme-info {
+  max-width: 600px;
+  display: flex;          /* flex para organizar verticalmente */
+  flex-direction: column; /* coluna */
+}
+
+/* Sinopse do filme */
+.filme-overview {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* Loading e filme não encontrado */
+.loading,
+.not-found {
+  text-align: center;
+  font-size: 24px;
+  margin-top: 50px;
+}
+
+/* Botão de trailer */
+.btn-trailer {
+  background: linear-gradient(45deg, #e50914, #b81d24);
+  color: #fff !important; 
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 15px rgba(229, 9, 20, 0.3);
+  text-decoration: none !important; 
+  width: 150px;
+
+  margin-top: auto;       /* empurra o botão para o final da coluna */
+  align-self: flex-start; /* alinha à esquerda, mude para center se quiser centralizado */
+}
+
+/* Hover do botão */
+.btn-trailer:hover {
+  background: linear-gradient(45deg, #ff0a16, #d81f28);
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(229, 9, 20, 0.6);
+}
+
+.btn-trailer:active {
+  transform: scale(0.95);
+}
